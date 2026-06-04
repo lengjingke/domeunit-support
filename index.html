@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DomeUnit - 技术支持</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.8;
+            color: #1a1a1a;
+            background: #f5f5f7;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #007AFF, #5856D6);
+            color: white;
+            padding: 60px 20px 40px;
+            text-align: center;
+        }
+
+        .header-icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 18px;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+        .header-icon img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .header h1 {
+            font-size: 2em;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            margin-bottom: 24px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+        }
+
+        .section h2 {
+            font-size: 1.4em;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: #1a1a1a;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section h2 .emoji {
+            font-size: 1.2em;
+        }
+
+        .section p {
+            margin-bottom: 12px;
+            color: #444;
+        }
+
+        .section ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .section ul li {
+            padding: 8px 0;
+            padding-left: 24px;
+            position: relative;
+            color: #444;
+        }
+
+        .section ul li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 16px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #007AFF;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #e8f4fd;
+            color: #007AFF;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 500;
+            margin-bottom: 16px;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        .feature-item {
+            background: #f5f5f7;
+            border-radius: 12px;
+            padding: 16px;
+            text-align: center;
+        }
+
+        .feature-item .icon {
+            font-size: 1.8em;
+            margin-bottom: 8px;
+        }
+
+        .feature-item .label {
+            font-size: 0.9em;
+            color: #666;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #f0f4ff, #e8ecff);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            margin-top: 12px;
+        }
+
+        .contact-box a {
+            color: #007AFF;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1em;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #999;
+            font-size: 0.85em;
+        }
+
+        .footer a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+
+        @media (max-width: 480px) {
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section {
+                padding: 24px 20px;
+            }
+
+            .header h1 {
+                font-size: 1.6em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="header-icon">
+        <img src="AppIcon.png" alt="DomeUnit">
+    </div>
+    <h1>DomeUnit</h1>
+    <p>智能单位转换工具</p>
+</div>
+
+<div class="container">
+
+    <div class="section">
+        <span class="badge">100% 本地处理</span>
+        <h2><span class="emoji">🔒</span> 隐私政策</h2>
+        <p>DomeUnit 非常重视您的隐私。本政策说明我们的应用如何处理您的数据。</p>
+        <ul>
+            <li>不收集、存储或传输任何个人数据</li>
+            <li>无用户数据上传至任何服务器</li>
+            <li>无分析或跟踪</li>
+            <li>无第三方广告</li>
+            <li>无需用户账户</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">📱</span> 关于应用</h2>
+        <p>DomeUnit 是一款简洁高效的单位转换工具，帮助您在日常生活和工作中快速完成各种单位换算。</p>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="icon">📏</div>
+                <div class="label">长度转换</div>
+            </div>
+            <div class="feature-item">
+                <div class="icon">⚖️</div>
+                <div class="label">重量转换</div>
+            </div>
+            <div class="feature-item">
+                <div class="icon">🌡️</div>
+                <div class="label">温度转换</div>
+            </div>
+            <div class="feature-item">
+                <div class="icon">💾</div>
+                <div class="label">面积转换</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">⚙️</span> 数据处理</h2>
+        <ul>
+            <li>所有转换计算完全在您的设备本地完成</li>
+            <li>汇率数据仅在需要时从公开数据源获取</li>
+            <li>设置偏好使用本地存储保存</li>
+            <li>不会向任何外部服务器发送数据</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">💰</span> 应用内购买</h2>
+        <p>DomeUnit 提供完整功能，支付由 Apple 通过 App Store 处理。我们无法访问您的支付信息。</p>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">👶</span> 儿童隐私</h2>
+        <p>DomeUnit 不会故意收集 13 岁以下儿童的数据。应用评级为 4+，不包含需要年龄限制的内容。</p>
+    </div>
+
+    <div class="section">
+        <h2><span class="emoji">✉️</span> 联系我们</h2>
+        <p>如果您对本隐私政策有任何疑问，请联系我们：</p>
+        <div class="contact-box">
+            <a href="mailto:49882649@qq.com">49882649@qq.com</a>
+        </div>
+    </div>
+
+</div>
+
+<div class="footer">
+    <p>最后更新：2026 年 6 月</p>
+    <p>&copy; 2026 DomeUnit. All rights reserved.</p>
+</div>
+
+</body>
+</html>
